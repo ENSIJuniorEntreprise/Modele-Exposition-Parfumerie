@@ -1,0 +1,129 @@
+{
+  "products": [
+    {
+      "id": 6,
+      "name": "Essence Royale",
+      "description": "Un accord majestueux de tubéreuse et d'ambre gris, digne des plus grands palais.",
+      "image": "https://images.unsplash.com/photo-1563170351-be82bc888aa4?q=80&w=1000&auto=format&fit=crop",
+      "quantity": 20,
+      "family": "Floral Oriental",
+      "price": 0,
+      "category": "mixte"
+    },
+    {
+      "id": 1769349642178,
+      "name": "ksdd ",
+      "description": "zk;s xx",
+      "quantity": 30,
+      "family": "sldk,c",
+      "image": "http://localhost:5000/uploads/1769349642169.png"
+    },
+    {
+      "id": 1770656206033,
+      "name": "parfun 1",
+      "description": "a;lm;s",
+      "quantity": 2,
+      "family": "boisé",
+      "price": 8,
+      "category": "homme",
+      "image": "http://localhost:5000/uploads/1770656206024.png"
+    },
+    {
+      "id": 1770656441329,
+      "name": "parfun 1",
+      "description": "jqksnxjq",
+      "quantity": 3,
+      "family": "boisé",
+      "price": 4,
+      "category": "mixte",
+      "image": "http://localhost:5000/uploads/1770656441326.png"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1769296635357,
+      "date": "2026-01-24T23:17:15.357Z",
+      "name": "skdn",
+      "email": "moalla123.karim@gmail.com",
+      "phone": "23456789",
+      "quantity": "2",
+      "productId": 1,
+      "productName": "Velours Noir",
+      "status": "Pending"
+    },
+    {
+      "id": 1769347427243,
+      "date": "2026-01-25T13:23:47.243Z",
+      "name": "moalla",
+      "email": "dev-email@wpengine.local",
+      "phone": "23456789",
+      "quantity": 1,
+      "productId": 1,
+      "productName": "Velours Noir",
+      "status": "Pending"
+    },
+    {
+      "id": 1769348418505,
+      "date": "2026-01-25T13:40:18.505Z",
+      "name": "moalla",
+      "email": "moalla123.karim@gmail.com",
+      "phone": "23456789",
+      "quantity": 1,
+      "productId": 1,
+      "productName": "Velours Noir",
+      "status": "Pending"
+    },
+    {
+      "id": 1769350961496,
+      "date": "2026-01-25T14:22:41.496Z",
+      "name": "xw; ",
+      "email": "2@gmail.com",
+      "phone": "",
+      "quantity": 1,
+      "productId": 1769350932384,
+      "productName": "moalla",
+      "status": "Pending"
+    },
+    {
+      "id": 1770238066835,
+      "date": "2026-02-04T20:47:46.835Z",
+      "name": "moalla",
+      "email": "moalla123.karim@gmail.com",
+      "quantity": 1,
+      "productId": 1770238047999,
+      "productName": "s;x ",
+      "status": "Pending"
+    },
+    {
+      "id": 1770656141717,
+      "date": "2026-02-09T16:55:41.717Z",
+      "name": "ahmed",
+      "email": "ahmed123@gmail.com",
+      "quantity": 1,
+      "productId": 4,
+      "productName": "Rose du Désert",
+      "status": "Pending"
+    },
+    {
+      "id": 1770656398461,
+      "date": "2026-02-09T16:59:58.461Z",
+      "name": "ahmed",
+      "email": "ahmed123@gmail.com",
+      "quantity": 1,
+      "productId": 6,
+      "productName": "Essence Royale",
+      "status": "Pending"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1769348510992,
+      "date": "2026-01-25T13:41:50.992Z",
+      "name": "sd:;cc",
+      "email": "dev-email@wpengine.local",
+      "subject": "sdc;csd",
+      "message": "sdkj s",
+      "status": "unread"
+    }
+  ]
+}

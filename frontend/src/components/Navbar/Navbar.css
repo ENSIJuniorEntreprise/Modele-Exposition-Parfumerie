@@ -1,0 +1,67 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent);
+    transition: padding 0.4s ease, background 0.4s ease;
+    mix-blend-mode: difference;
+    /* Ensures visibility on light/dark backgrounds */
+    color: #fff;
+}
+
+.navbar.scrolled {
+    background-color: rgba(5, 5, 5, 0.9);
+    padding: 20px 60px;
+    backdrop-filter: blur(10px);
+    mix-blend-mode: normal;
+}
+
+.navbar-logo a {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 40px;
+}
+
+.navbar-links a {
+    font-family: var(--font-body);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+    position: relative;
+    opacity: 0.8;
+}
+
+.navbar-links a:hover {
+    opacity: 1;
+}
+
+.navbar-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--color-white);
+    transition: width 0.3s ease;
+}
+
+.navbar-links a:hover::after {
+    width: 20px;
+    /* Small refined line */
+}
